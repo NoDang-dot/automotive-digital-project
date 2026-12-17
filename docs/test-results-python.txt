@@ -1,0 +1,11 @@
+test_3_and_8_year_checkpoints (test_tco_engine.TcoPythonCrosscheck.test_3_and_8_year_checkpoints) ... ok
+test_5_year_base_matches_saved_tv4 (test_tco_engine.TcoPythonCrosscheck.test_5_year_base_matches_saved_tv4) ... ok
+test_annual_distance_zero_rejected (test_tco_engine.TcoPythonCrosscheck.test_annual_distance_zero_rejected) ... ok
+test_discount_zero_equals_nominal (test_tco_engine.TcoPythonCrosscheck.test_discount_zero_equals_nominal) ... ok
+test_sensitivity_swing_checkpoints (test_tco_engine.TcoPythonCrosscheck.test_sensitivity_swing_checkpoints) ... ok
+test_ttw_and_grid_are_separate (test_tco_engine.TcoPythonCrosscheck.test_ttw_and_grid_are_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

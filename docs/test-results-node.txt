@@ -1,0 +1,136 @@
+TAP version 13
+# Subtest: base TCO reproduces TV4 checkpoints within 1 VND
+ok 1 - base TCO reproduces TV4 checkpoints within 1 VND
+  ---
+  duration_ms: 1.844933
+  type: 'test'
+  ...
+# Subtest: energy per km matches the SSOT examples
+ok 2 - energy per km matches the SSOT examples
+  ---
+  duration_ms: 0.165079
+  type: 'test'
+  ...
+# Subtest: initially cheaper BEV has immediate break-even but keeps the full curve
+ok 3 - initially cheaper BEV has immediate break-even but keeps the full curve
+  ---
+  duration_ms: 0.508217
+  type: 'test'
+  ...
+# Subtest: 12% BEV registration tax yields break-even near 2.57 years
+ok 4 - 12% BEV registration tax yields break-even near 2.57 years
+  ---
+  duration_ms: 0.223598
+  type: 'test'
+  ...
+# Subtest: zero annual distance is rejected by TCO model
+ok 5 - zero annual distance is rejected by TCO model
+  ---
+  duration_ms: 0.468427
+  type: 'test'
+  ...
+# Subtest: negative or non-finite price is rejected
+ok 6 - negative or non-finite price is rejected
+  ---
+  duration_ms: 0.176406
+  type: 'test'
+  ...
+# Subtest: ownership horizon must be between 1 and 10 years
+ok 7 - ownership horizon must be between 1 and 10 years
+  ---
+  duration_ms: 0.184007
+  type: 'test'
+  ...
+# Subtest: TCO_NPV equals nominal TCO when discount rate is zero
+ok 8 - TCO_NPV equals nominal TCO when discount rate is zero
+  ---
+  duration_ms: 0.176507
+  type: 'test'
+  ...
+# Subtest: battery replacement is included in year 8, not year 5
+ok 9 - battery replacement is included in year 8, not year 5
+  ---
+  duration_ms: 6.870535
+  type: 'test'
+  ...
+# Subtest: TTW and grid indirect emissions are separated
+ok 10 - TTW and grid indirect emissions are separated
+  ---
+  duration_ms: 0.494406
+  type: 'test'
+  ...
+# Subtest: 27-case sensitivity matrix is generated
+ok 11 - 27-case sensitivity matrix is generated
+  ---
+  duration_ms: 3.577727
+  type: 'test'
+  ...
+# Subtest: no NaN or Infinity in serializable core output
+ok 12 - no NaN or Infinity in serializable core output
+  ---
+  duration_ms: 2.553242
+  type: 'test'
+  ...
+# Subtest: 3-year and 8-year legacy checkpoints reproduce TV4
+ok 13 - 3-year and 8-year legacy checkpoints reproduce TV4
+  ---
+  duration_ms: 0.452843
+  type: 'test'
+  ...
+# Subtest: high BEV electricity cost and higher initial investment can yield no payback
+ok 14 - high BEV electricity cost and higher initial investment can yield no payback
+  ---
+  duration_ms: 0.127742
+  type: 'test'
+  ...
+# Subtest: resale age curve is separate from original TV4 constant residual assumption
+ok 15 - resale age curve is separate from original TV4 constant residual assumption
+  ---
+  duration_ms: 1.359601
+  type: 'test'
+  ...
+# Subtest: annual CO2 estimates use TTW and show indirect grid estimate separately
+ok 16 - annual CO2 estimates use TTW and show indirect grid estimate separately
+  ---
+  duration_ms: 1.247432
+  type: 'test'
+  ...
+# Subtest: scenario engine rejects null and missing model parameters
+ok 17 - scenario engine rejects null and missing model parameters
+  ---
+  duration_ms: 0.240603
+  type: 'test'
+  ...
+# Subtest: annual energy and maintenance escalation follow their configured growth rates
+ok 18 - annual energy and maintenance escalation follow their configured growth rates
+  ---
+  duration_ms: 0.098639
+  type: 'test'
+  ...
+# Subtest: sensitivity ranking is descending and 27 scenario cells are unique
+ok 19 - sensitivity ranking is descending and 27 scenario cells are unique
+  ---
+  duration_ms: 1.306812
+  type: 'test'
+  ...
+# Subtest: approved resale and electricity sensitivity ranges reproduce TV4 swing checkpoints
+ok 20 - approved resale and electricity sensitivity ranges reproduce TV4 swing checkpoints
+  ---
+  duration_ms: 1.10698
+  type: 'test'
+  ...
+# Subtest: break-even exposes simple annual and variable-only estimates separately from exact cash-flow payback
+ok 21 - break-even exposes simple annual and variable-only estimates separately from exact cash-flow payback
+  ---
+  duration_ms: 0.098649
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 102.47694

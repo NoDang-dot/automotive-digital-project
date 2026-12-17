@@ -1,0 +1,101 @@
+{
+  "file": "experimental_output.json",
+  "iceTco": 566587747.9764992,
+  "bevTco": 485759842.51312876,
+  "delta": -80827905.46337044,
+  "iceNpv": 598001440.7810296,
+  "bevNpv": 526661532.00239444,
+  "breakEven": {
+    "breakEvenYear": 0,
+    "exactYear": 0,
+    "breakEvenKm": 0,
+    "simpleYear": 0,
+    "simpleKm": 0,
+    "variableOnlyKm": 0,
+    "annualSavingYear1": 16598430.13333334,
+    "status": "IMMEDIATE",
+    "deltaInitial": -18680000,
+    "deltaVariablePerKm": 871.8953422222223,
+    "series": [
+      {
+        "year": 0,
+        "iceCumulative": 567680000,
+        "bevCumulative": 549000000,
+        "balance": -18680000
+      },
+      {
+        "year": 1,
+        "iceCumulative": 619653320,
+        "bevCumulative": 584374889.8666667,
+        "balance": -35278430.13333334
+      },
+      {
+        "year": 2,
+        "iceCumulative": 672280692.8,
+        "bevCumulative": 619381988.6613333,
+        "balance": -52898704.138666674
+      },
+      {
+        "year": 3,
+        "iceCumulative": 725710546.112,
+        "bevCumulative": 654192302.74112,
+        "balance": -71518243.37088002
+      },
+      {
+        "year": 4,
+        "iceCumulative": 780084300.88448,
+        "bevCumulative": 688956829.0174315,
+        "balance": -91127471.86704856
+      },
+      {
+        "year": 5,
+        "iceCumulative": 835537747.9764992,
+        "bevCumulative": 723809842.5131288,
+        "balance": -111727905.4633705
+      }
+    ]
+  },
+  "emissions": {
+    "ice": {
+      "scope": "TTW",
+      "annualEnergy": 1044,
+      "annualCo2Kg": 2411.64,
+      "co2GramsPerKm": 160.776,
+      "factorLabel": "Giả định mô phỏng"
+    },
+    "bev": {
+      "scope": "TTW",
+      "annualEnergy": 0,
+      "annualCo2Kg": 0,
+      "co2GramsPerKm": 0,
+      "gridKwh": 2283.9999999999995,
+      "gridCo2Kg": 1484.5999999999997,
+      "gridCo2GramsPerKm": 98.97333333333331,
+      "factorLabel": "Giả định mô phỏng – không phải hệ số chính thức của Việt Nam"
+    },
+    "ownershipPeriodYears": 5,
+    "ownershipPeriod": {
+      "iceTtwKg": 12058.199999999999,
+      "bevTtwKg": 0,
+      "bevGridIndirectKg": 7422.999999999998
+    },
+    "comparison": {
+      "ttwAvoidedKgPerYear": 2411.64,
+      "bevGridIndirectKgPerYear": 1484.5999999999997
+    },
+    "factors": {
+      "gasolineKgCo2PerLiter": 2.31,
+      "gridKgCo2PerKwh": 0.65,
+      "label": "Giả định mô phỏng"
+    }
+  }
+}
+
+PYTHON ↔ JAVASCRIPT CROSS-CHECK
+ice_tco_abs_diff_vnd: 0.00000000
+bev_tco_abs_diff_vnd: 0.00000000
+ice_npv_abs_diff_vnd: 0.00000000
+bev_npv_abs_diff_vnd: 0.00000000
+sensitivity_rows: 7 | max_swing_diff_vnd: 0.00000000
+CROSS-CHECK PASS: TCO/NPV/sensitivity sai lệch < 1 VNĐ
+Đã xuất 9 biểu đồ vào /mnt/data/automotive-digital-project/docs/charts

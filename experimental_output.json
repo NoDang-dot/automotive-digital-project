@@ -1,0 +1,1488 @@
+{
+  "meta": {
+    "engineVersion": "1.0.0-ssot",
+    "priceReferenceDate": "2026-12-10",
+    "currency": "VND",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "assumptionLabel": "Giả định mô phỏng khi không có nguồn công bố được xác minh độc lập",
+    "units": {
+      "distance": "km",
+      "energyFuel": "L",
+      "energyElectric": "kWh",
+      "money": "VND",
+      "costPerKm": "VND/km",
+      "emissions": "kg CO2/year",
+      "emissionsIntensity": "g CO2/km"
+    },
+    "assumptions": {
+      "kmPerYear": 15000,
+      "years": 5,
+      "discountRate": 0.08,
+      "energyGrowth": 0.04,
+      "maintenanceGrowth": 0.06,
+      "parkingMonthly": 1000000,
+      "roadFeeAnnual": 1560000,
+      "inspectionFee": 380000,
+      "inspectionCycleYears": 2,
+      "plateFee": 20000000,
+      "insuranceRate": 0.012,
+      "electricityGridFactorKgPerKwh": 0.65,
+      "gasolineFactorKgPerLiter": 2.31
+    },
+    "notes": [
+      "Kịch bản gốc giữ tỷ lệ thanh lý TV4 55%/45%.",
+      "Đường cong thanh lý 10 năm là giả định mô phỏng được phê duyệt bổ sung.",
+      "TTW không bao gồm phát thải tại nhà máy điện."
+    ]
+  },
+  "base": {
+    "ice": {
+      "id": "ICE-ACCENT",
+      "name": "Hyundai Accent 1.5 AT",
+      "upfront": {
+        "total": 567680000
+      },
+      "tcoNominal": 566587747.9764992,
+      "tcoNpv": 598001440.7810296,
+      "tcoPerKm": 7554.503306353323,
+      "energyPerKm": 1463.6879999999999,
+      "resale": 268950000,
+      "resaleRate": 0.55,
+      "variablePerKm": 1623.6879999999999,
+      "yearly": [
+        {
+          "year": 1,
+          "energy": 21955320,
+          "maintenance": 8000000,
+          "tires": 2400000,
+          "insurance": 5868000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 51973320
+        },
+        {
+          "year": 2,
+          "energy": 22833532.8,
+          "maintenance": 8480000,
+          "tires": 2400000,
+          "insurance": 5163840,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 52627372.8
+        },
+        {
+          "year": 3,
+          "energy": 23746874.112000003,
+          "maintenance": 8988800.000000002,
+          "tires": 2400000,
+          "insurance": 4544179.2,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 53429853.31200001
+        },
+        {
+          "year": 4,
+          "energy": 24696749.07648,
+          "maintenance": 9528128.000000002,
+          "tires": 2400000,
+          "insurance": 3998877.6960000005,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 54373754.77248
+        },
+        {
+          "year": 5,
+          "energy": 25684619.039539203,
+          "maintenance": 10099815.680000003,
+          "tires": 2400000,
+          "insurance": 3519012.37248,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 55453447.09201921
+        }
+      ],
+      "totalKm": 75000
+    },
+    "bev": {
+      "id": "BEV-VF5",
+      "name": "VinFast VF 5 Plus",
+      "upfront": {
+        "total": 549000000
+      },
+      "tcoNominal": 485759842.51312876,
+      "tcoNpv": 526661532.00239444,
+      "tcoPerKm": 6476.79790017505,
+      "energyPerKm": 574.0148799999998,
+      "resale": 238050000,
+      "resaleRate": 0.45,
+      "variablePerKm": 751.7926577777775,
+      "yearly": [
+        {
+          "year": 1,
+          "energy": 8610223.199999997,
+          "maintenance": 4000000,
+          "tires": 2666666.6666666665,
+          "insurance": 6348000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35374889.86666666
+        },
+        {
+          "year": 2,
+          "energy": 8954632.127999997,
+          "maintenance": 4240000,
+          "tires": 2666666.6666666665,
+          "insurance": 5395800,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35007098.79466666
+        },
+        {
+          "year": 3,
+          "energy": 9312817.413119998,
+          "maintenance": 4494400.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 4586429.999999999,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34810314.07978666
+        },
+        {
+          "year": 4,
+          "energy": 9685330.109644799,
+          "maintenance": 4764064.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 3898465.4999999995,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34764526.27631147
+        },
+        {
+          "year": 5,
+          "energy": 10072743.314030591,
+          "maintenance": 5049907.840000002,
+          "tires": 2666666.6666666665,
+          "insurance": 3313695.6749999993,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34853013.49569726
+        }
+      ],
+      "totalKm": 75000
+    },
+    "diff": {
+      "tcoNominal": -80827905.46337044,
+      "tcoNpv": -71339908.77863514,
+      "winner": "BEV",
+      "saving": 80827905.46337044,
+      "savingPercent": 14.265734787248347
+    },
+    "breakEven": {
+      "breakEvenYear": 0,
+      "exactYear": 0,
+      "breakEvenKm": 0,
+      "simpleYear": 0,
+      "simpleKm": 0,
+      "variableOnlyKm": 0,
+      "annualSavingYear1": 16598430.13333334,
+      "status": "IMMEDIATE",
+      "deltaInitial": -18680000,
+      "deltaVariablePerKm": 871.8953422222223,
+      "series": [
+        {
+          "year": 0,
+          "iceCumulative": 567680000,
+          "bevCumulative": 549000000,
+          "balance": -18680000
+        },
+        {
+          "year": 1,
+          "iceCumulative": 619653320,
+          "bevCumulative": 584374889.8666667,
+          "balance": -35278430.13333334
+        },
+        {
+          "year": 2,
+          "iceCumulative": 672280692.8,
+          "bevCumulative": 619381988.6613333,
+          "balance": -52898704.138666674
+        },
+        {
+          "year": 3,
+          "iceCumulative": 725710546.112,
+          "bevCumulative": 654192302.74112,
+          "balance": -71518243.37088002
+        },
+        {
+          "year": 4,
+          "iceCumulative": 780084300.88448,
+          "bevCumulative": 688956829.0174315,
+          "balance": -91127471.86704856
+        },
+        {
+          "year": 5,
+          "iceCumulative": 835537747.9764992,
+          "bevCumulative": 723809842.5131288,
+          "balance": -111727905.4633705
+        }
+      ]
+    },
+    "breakEvenKm": {
+      "km": 0,
+      "status": "IMMEDIATE"
+    }
+  },
+  "noEvRegistrationExemption": {
+    "ice": {
+      "id": "ICE-ACCENT",
+      "name": "Hyundai Accent 1.5 AT",
+      "upfront": {
+        "total": 567680000
+      },
+      "tcoNominal": 566587747.9764992,
+      "tcoNpv": 598001440.7810296,
+      "tcoPerKm": 7554.503306353323,
+      "energyPerKm": 1463.6879999999999,
+      "resale": 268950000,
+      "resaleRate": 0.55,
+      "variablePerKm": 1623.6879999999999,
+      "yearly": [
+        {
+          "year": 1,
+          "energy": 21955320,
+          "maintenance": 8000000,
+          "tires": 2400000,
+          "insurance": 5868000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 51973320
+        },
+        {
+          "year": 2,
+          "energy": 22833532.8,
+          "maintenance": 8480000,
+          "tires": 2400000,
+          "insurance": 5163840,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 52627372.8
+        },
+        {
+          "year": 3,
+          "energy": 23746874.112000003,
+          "maintenance": 8988800.000000002,
+          "tires": 2400000,
+          "insurance": 4544179.2,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 53429853.31200001
+        },
+        {
+          "year": 4,
+          "energy": 24696749.07648,
+          "maintenance": 9528128.000000002,
+          "tires": 2400000,
+          "insurance": 3998877.6960000005,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 54373754.77248
+        },
+        {
+          "year": 5,
+          "energy": 25684619.039539203,
+          "maintenance": 10099815.680000003,
+          "tires": 2400000,
+          "insurance": 3519012.37248,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 55453447.09201921
+        }
+      ],
+      "totalKm": 75000
+    },
+    "bev": {
+      "id": "BEV-VF5",
+      "name": "VinFast VF 5 Plus",
+      "upfront": {
+        "total": 612480000
+      },
+      "tcoNominal": 549239842.5131288,
+      "tcoNpv": 590141532.0023944,
+      "tcoPerKm": 7323.19790017505,
+      "energyPerKm": 574.0148799999998,
+      "resale": 238050000,
+      "resaleRate": 0.45,
+      "variablePerKm": 751.7926577777775,
+      "yearly": [
+        {
+          "year": 1,
+          "energy": 8610223.199999997,
+          "maintenance": 4000000,
+          "tires": 2666666.6666666665,
+          "insurance": 6348000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35374889.86666666
+        },
+        {
+          "year": 2,
+          "energy": 8954632.127999997,
+          "maintenance": 4240000,
+          "tires": 2666666.6666666665,
+          "insurance": 5395800,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35007098.79466666
+        },
+        {
+          "year": 3,
+          "energy": 9312817.413119998,
+          "maintenance": 4494400.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 4586429.999999999,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34810314.07978666
+        },
+        {
+          "year": 4,
+          "energy": 9685330.109644799,
+          "maintenance": 4764064.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 3898465.4999999995,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34764526.27631147
+        },
+        {
+          "year": 5,
+          "energy": 10072743.314030591,
+          "maintenance": 5049907.840000002,
+          "tires": 2666666.6666666665,
+          "insurance": 3313695.6749999993,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34853013.49569726
+        }
+      ],
+      "totalKm": 75000
+    },
+    "diff": {
+      "tcoNominal": -17347905.463370442,
+      "tcoNpv": -7859908.778635144,
+      "winner": "BEV",
+      "saving": 17347905.463370442,
+      "savingPercent": 3.06182149637482
+    },
+    "breakEven": {
+      "breakEvenYear": 3,
+      "exactYear": 2.5682898878091893,
+      "breakEvenKm": 38524.34831713784,
+      "simpleYear": 2.6990504306808893,
+      "simpleKm": 40485.75646021334,
+      "variableOnlyKm": 51382.31371418624,
+      "annualSavingYear1": 16598430.13333334,
+      "status": "REACHED",
+      "deltaInitial": 44800000,
+      "deltaVariablePerKm": 871.8953422222223,
+      "series": [
+        {
+          "year": 0,
+          "iceCumulative": 567680000,
+          "bevCumulative": 612480000,
+          "balance": 44800000
+        },
+        {
+          "year": 1,
+          "iceCumulative": 619653320,
+          "bevCumulative": 647854889.8666667,
+          "balance": 28201569.86666666
+        },
+        {
+          "year": 2,
+          "iceCumulative": 672280692.8,
+          "bevCumulative": 682861988.6613333,
+          "balance": 10581295.861333326
+        },
+        {
+          "year": 3,
+          "iceCumulative": 725710546.112,
+          "bevCumulative": 717672302.74112,
+          "balance": -8038243.370880023
+        },
+        {
+          "year": 4,
+          "iceCumulative": 780084300.88448,
+          "bevCumulative": 752436829.0174315,
+          "balance": -27647471.867048554
+        },
+        {
+          "year": 5,
+          "iceCumulative": 835537747.9764992,
+          "bevCumulative": 787289842.5131288,
+          "balance": -48247905.4633705
+        }
+      ]
+    }
+  },
+  "yearly10": [
+    {
+      "year": 1,
+      "original": {
+        "ice": 350703320,
+        "bev": 346324889.8666667
+      },
+      "ageCurve": {
+        "ice": 179553320,
+        "bev": 134724889.86666667
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 1,
+          "energy": 21955320,
+          "maintenance": 8000000,
+          "tires": 2400000,
+          "insurance": 5868000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 51973320
+        },
+        "bev": {
+          "year": 1,
+          "energy": 8610223.199999997,
+          "maintenance": 4000000,
+          "tires": 2666666.6666666665,
+          "insurance": 6348000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35374889.86666666
+        }
+      }
+    },
+    {
+      "year": 2,
+      "original": {
+        "ice": 403330692.79999995,
+        "bev": 381331988.6613333
+      },
+      "ageCurve": {
+        "ice": 281080692.79999995,
+        "bev": 238501988.66133332
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 2,
+          "energy": 22833532.8,
+          "maintenance": 8480000,
+          "tires": 2400000,
+          "insurance": 5163840,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 52627372.8
+        },
+        "bev": {
+          "year": 2,
+          "energy": 8954632.127999997,
+          "maintenance": 4240000,
+          "tires": 2666666.6666666665,
+          "insurance": 5395800,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35007098.79466666
+        }
+      }
+    },
+    {
+      "year": 3,
+      "original": {
+        "ice": 456760546.112,
+        "bev": 416142302.74112
+      },
+      "ageCurve": {
+        "ice": 383410546.112,
+        "bev": 336792302.74112
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 3,
+          "energy": 23746874.112000003,
+          "maintenance": 8988800.000000002,
+          "tires": 2400000,
+          "insurance": 4544179.2,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 53429853.31200001
+        },
+        "bev": {
+          "year": 3,
+          "energy": 9312817.413119998,
+          "maintenance": 4494400.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 4586429.999999999,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34810314.07978666
+        }
+      }
+    },
+    {
+      "year": 4,
+      "original": {
+        "ice": 511134300.88448,
+        "bev": 450906829.0174315
+      },
+      "ageCurve": {
+        "ice": 476904300.88448,
+        "bev": 413876829.0174315
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 4,
+          "energy": 24696749.07648,
+          "maintenance": 9528128.000000002,
+          "tires": 2400000,
+          "insurance": 3998877.6960000005,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 54373754.77248
+        },
+        "bev": {
+          "year": 4,
+          "energy": 9685330.109644799,
+          "maintenance": 4764064.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 3898465.4999999995,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34764526.27631147
+        }
+      }
+    },
+    {
+      "year": 5,
+      "original": {
+        "ice": 566587747.9764992,
+        "bev": 485759842.51312876
+      },
+      "ageCurve": {
+        "ice": 566587747.9764992,
+        "bev": 485759842.51312876
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 5,
+          "energy": 25684619.039539203,
+          "maintenance": 10099815.680000003,
+          "tires": 2400000,
+          "insurance": 3519012.37248,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 55453447.09201921
+        },
+        "bev": {
+          "year": 5,
+          "energy": 10072743.314030591,
+          "maintenance": 5049907.840000002,
+          "tires": 2666666.6666666665,
+          "insurance": 3313695.6749999993,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34853013.49569726
+        }
+      }
+    },
+    {
+      "year": 6,
+      "original": {
+        "ice": 623252287.2862024,
+        "bev": 520821705.8605372
+      },
+      "ageCurve": {
+        "ice": 657482287.2862024,
+        "bev": 557851705.8605372
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 6,
+          "energy": 26712003.80112077,
+          "maintenance": 10705804.620800002,
+          "tires": 2400000,
+          "insurance": 3096730.8877824,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 56664539.30970317
+        },
+        "bev": {
+          "year": 6,
+          "energy": 10475653.046591813,
+          "maintenance": 5352902.310400001,
+          "tires": 2666666.6666666665,
+          "insurance": 2816641.3237499995,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35061863.34740848
+        }
+      }
+    },
+    {
+      "year": 7,
+      "original": {
+        "ice": 681256047.3186646,
+        "bev": 556201273.2698708
+      },
+      "ageCurve": {
+        "ice": 749716047.3186646,
+        "bev": 630261273.2698708
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 7,
+          "energy": 27780483.953165602,
+          "maintenance": 11348152.898048002,
+          "tires": 2400000,
+          "insurance": 2725123.181248512,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 58003760.03246212
+        },
+        "bev": {
+          "year": 7,
+          "energy": 10894679.168455487,
+          "maintenance": 5674076.449024001,
+          "tires": 2666666.6666666665,
+          "insurance": 2394145.1251874994,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35379567.409333654
+        }
+      }
+    },
+    {
+      "year": 8,
+      "original": {
+        "ice": 740724901.1013863,
+        "bev": 741997950.664106
+      },
+      "ageCurve": {
+        "ice": 838524901.1013863,
+        "bev": 847797950.664106
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 8,
+          "energy": 28891703.311292227,
+          "maintenance": 12029042.071930885,
+          "tires": 2400000,
+          "insurance": 2398108.399498691,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 59468853.78272181
+        },
+        "bev": {
+          "year": 8,
+          "energy": 11330466.335193707,
+          "maintenance": 6014521.035965443,
+          "tires": 2666666.6666666665,
+          "insurance": 2035023.3564093749,
+          "fixed": 13750000,
+          "battery": 150000000,
+          "total": 185796677.3942352
+        }
+      }
+    },
+    {
+      "year": 9,
+      "original": {
+        "ice": 801783392.5329359,
+        "bev": 778303464.4704454
+      },
+      "ageCurve": {
+        "ice": 924033392.5329359,
+        "bev": 905263464.4704454
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 9,
+          "energy": 30047371.44374392,
+          "maintenance": 12750784.596246738,
+          "tires": 2400000,
+          "insurance": 2110335.391558848,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 61058491.43154951
+        },
+        "bev": {
+          "year": 9,
+          "energy": 11783684.988601457,
+          "maintenance": 6375392.298123369,
+          "tires": 2666666.6666666665,
+          "insurance": 1729769.8529479685,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 36305513.806339465
+        }
+      }
+    },
+    {
+      "year": 10,
+      "original": {
+        "ice": 864555585.6510229,
+        "bev": 815203383.7362742
+      },
+      "ageCurve": {
+        "ice": 1011255585.6510229,
+        "bev": 963323383.7362742
+      },
+      "annualCosts": {
+        "ice": {
+          "year": 10,
+          "energy": 31249266.30149368,
+          "maintenance": 13515831.672021544,
+          "tires": 2400000,
+          "insurance": 1857095.144571786,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 62772193.11808701
+        },
+        "bev": {
+          "year": 10,
+          "energy": 12255032.388145514,
+          "maintenance": 6757915.836010772,
+          "tires": 2666666.6666666665,
+          "insurance": 1470304.375005773,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 36899919.26582873
+        }
+      }
+    }
+  ],
+  "extended10": {
+    "ice": {
+      "id": "ICE-ACCENT",
+      "name": "Hyundai Accent 1.5 AT",
+      "upfront": {
+        "total": 567680000
+      },
+      "tcoNominal": 1011255585.6510229,
+      "tcoNpv": 885721085.8213668,
+      "tcoPerKm": 6741.703904340153,
+      "energyPerKm": 1463.6879999999999,
+      "resale": 122250000,
+      "resaleRate": 0.25,
+      "variablePerKm": 1623.6879999999999,
+      "yearly": [
+        {
+          "year": 1,
+          "energy": 21955320,
+          "maintenance": 8000000,
+          "tires": 2400000,
+          "insurance": 5868000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 51973320
+        },
+        {
+          "year": 2,
+          "energy": 22833532.8,
+          "maintenance": 8480000,
+          "tires": 2400000,
+          "insurance": 5163840,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 52627372.8
+        },
+        {
+          "year": 3,
+          "energy": 23746874.112000003,
+          "maintenance": 8988800.000000002,
+          "tires": 2400000,
+          "insurance": 4544179.2,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 53429853.31200001
+        },
+        {
+          "year": 4,
+          "energy": 24696749.07648,
+          "maintenance": 9528128.000000002,
+          "tires": 2400000,
+          "insurance": 3998877.6960000005,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 54373754.77248
+        },
+        {
+          "year": 5,
+          "energy": 25684619.039539203,
+          "maintenance": 10099815.680000003,
+          "tires": 2400000,
+          "insurance": 3519012.37248,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 55453447.09201921
+        },
+        {
+          "year": 6,
+          "energy": 26712003.80112077,
+          "maintenance": 10705804.620800002,
+          "tires": 2400000,
+          "insurance": 3096730.8877824,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 56664539.30970317
+        },
+        {
+          "year": 7,
+          "energy": 27780483.953165602,
+          "maintenance": 11348152.898048002,
+          "tires": 2400000,
+          "insurance": 2725123.181248512,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 58003760.03246212
+        },
+        {
+          "year": 8,
+          "energy": 28891703.311292227,
+          "maintenance": 12029042.071930885,
+          "tires": 2400000,
+          "insurance": 2398108.399498691,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 59468853.78272181
+        },
+        {
+          "year": 9,
+          "energy": 30047371.44374392,
+          "maintenance": 12750784.596246738,
+          "tires": 2400000,
+          "insurance": 2110335.391558848,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 61058491.43154951
+        },
+        {
+          "year": 10,
+          "energy": 31249266.30149368,
+          "maintenance": 13515831.672021544,
+          "tires": 2400000,
+          "insurance": 1857095.144571786,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 62772193.11808701
+        }
+      ],
+      "totalKm": 150000
+    },
+    "bev": {
+      "id": "BEV-VF5",
+      "name": "VinFast VF 5 Plus",
+      "upfront": {
+        "total": 549000000
+      },
+      "tcoNominal": 963323383.7362742,
+      "tcoNpv": 825391692.5256995,
+      "tcoPerKm": 6422.155891575162,
+      "energyPerKm": 574.0148799999998,
+      "resale": 89930000,
+      "resaleRate": 0.17,
+      "variablePerKm": 751.7926577777775,
+      "yearly": [
+        {
+          "year": 1,
+          "energy": 8610223.199999997,
+          "maintenance": 4000000,
+          "tires": 2666666.6666666665,
+          "insurance": 6348000,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35374889.86666666
+        },
+        {
+          "year": 2,
+          "energy": 8954632.127999997,
+          "maintenance": 4240000,
+          "tires": 2666666.6666666665,
+          "insurance": 5395800,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35007098.79466666
+        },
+        {
+          "year": 3,
+          "energy": 9312817.413119998,
+          "maintenance": 4494400.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 4586429.999999999,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34810314.07978666
+        },
+        {
+          "year": 4,
+          "energy": 9685330.109644799,
+          "maintenance": 4764064.000000001,
+          "tires": 2666666.6666666665,
+          "insurance": 3898465.4999999995,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34764526.27631147
+        },
+        {
+          "year": 5,
+          "energy": 10072743.314030591,
+          "maintenance": 5049907.840000002,
+          "tires": 2666666.6666666665,
+          "insurance": 3313695.6749999993,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 34853013.49569726
+        },
+        {
+          "year": 6,
+          "energy": 10475653.046591813,
+          "maintenance": 5352902.310400001,
+          "tires": 2666666.6666666665,
+          "insurance": 2816641.3237499995,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35061863.34740848
+        },
+        {
+          "year": 7,
+          "energy": 10894679.168455487,
+          "maintenance": 5674076.449024001,
+          "tires": 2666666.6666666665,
+          "insurance": 2394145.1251874994,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 35379567.409333654
+        },
+        {
+          "year": 8,
+          "energy": 11330466.335193707,
+          "maintenance": 6014521.035965443,
+          "tires": 2666666.6666666665,
+          "insurance": 2035023.3564093749,
+          "fixed": 13750000,
+          "battery": 150000000,
+          "total": 185796677.3942352
+        },
+        {
+          "year": 9,
+          "energy": 11783684.988601457,
+          "maintenance": 6375392.298123369,
+          "tires": 2666666.6666666665,
+          "insurance": 1729769.8529479685,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 36305513.806339465
+        },
+        {
+          "year": 10,
+          "energy": 12255032.388145514,
+          "maintenance": 6757915.836010772,
+          "tires": 2666666.6666666665,
+          "insurance": 1470304.375005773,
+          "fixed": 13750000,
+          "battery": 0,
+          "total": 36899919.26582873
+        }
+      ],
+      "totalKm": 150000
+    },
+    "diff": {
+      "tcoNominal": -47932201.91474867,
+      "tcoNpv": -60329393.29566729,
+      "winner": "BEV",
+      "saving": 47932201.91474867,
+      "savingPercent": 4.739870176725999
+    },
+    "breakEven": {
+      "breakEvenYear": 0,
+      "exactYear": 0,
+      "breakEvenKm": 0,
+      "simpleYear": 0,
+      "simpleKm": 0,
+      "variableOnlyKm": 0,
+      "annualSavingYear1": 16598430.13333334,
+      "status": "IMMEDIATE",
+      "deltaInitial": -18680000,
+      "deltaVariablePerKm": 871.8953422222223,
+      "series": [
+        {
+          "year": 0,
+          "iceCumulative": 567680000,
+          "bevCumulative": 549000000,
+          "balance": -18680000
+        },
+        {
+          "year": 1,
+          "iceCumulative": 619653320,
+          "bevCumulative": 584374889.8666667,
+          "balance": -35278430.13333334
+        },
+        {
+          "year": 2,
+          "iceCumulative": 672280692.8,
+          "bevCumulative": 619381988.6613333,
+          "balance": -52898704.138666674
+        },
+        {
+          "year": 3,
+          "iceCumulative": 725710546.112,
+          "bevCumulative": 654192302.74112,
+          "balance": -71518243.37088002
+        },
+        {
+          "year": 4,
+          "iceCumulative": 780084300.88448,
+          "bevCumulative": 688956829.0174315,
+          "balance": -91127471.86704856
+        },
+        {
+          "year": 5,
+          "iceCumulative": 835537747.9764992,
+          "bevCumulative": 723809842.5131288,
+          "balance": -111727905.4633705
+        },
+        {
+          "year": 6,
+          "iceCumulative": 892202287.2862024,
+          "bevCumulative": 758871705.8605372,
+          "balance": -133330581.4256652
+        },
+        {
+          "year": 7,
+          "iceCumulative": 950206047.3186646,
+          "bevCumulative": 794251273.2698708,
+          "balance": -155954774.04879367
+        },
+        {
+          "year": 8,
+          "iceCumulative": 1009674901.1013863,
+          "bevCumulative": 980047950.664106,
+          "balance": -29626950.437280297
+        },
+        {
+          "year": 9,
+          "iceCumulative": 1070733392.5329359,
+          "bevCumulative": 1016353464.4704454,
+          "balance": -54379928.062490344
+        },
+        {
+          "year": 10,
+          "iceCumulative": 1133505585.651023,
+          "bevCumulative": 1053253383.7362742,
+          "balance": -80252201.91474862
+        }
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "key": "residualBEV",
+      "label": "Tỷ lệ bán lại xe điện",
+      "low": 0.35,
+      "high": 0.55,
+      "lowDelta": -27927905.463370442,
+      "highDelta": -133727905.46337044,
+      "swing": 105800000
+    },
+    {
+      "key": "residualICE",
+      "label": "Tỷ lệ bán lại xe xăng",
+      "low": 0.45,
+      "high": 0.65,
+      "lowDelta": -129727905.46337044,
+      "highDelta": -31927905.463370442,
+      "swing": 97800000
+    },
+    {
+      "key": "kmPerYear",
+      "label": "Quãng đường/năm",
+      "low": 9000,
+      "high": 21000,
+      "lowDelta": -52448699.2514143,
+      "highDelta": -109207111.6753267,
+      "swing": 56758412.423912406
+    },
+    {
+      "key": "fuelPrice",
+      "label": "Giá xăng",
+      "low": 16824,
+      "high": 25236,
+      "lowDelta": -57044486.45776665,
+      "highDelta": -104611324.46897435,
+      "swing": 47566838.0112077
+    },
+    {
+      "key": "maintenanceICE",
+      "label": "Bảo dưỡng xe xăng",
+      "low": 5600000,
+      "high": 10400000,
+      "lowDelta": -67298882.35937047,
+      "highDelta": -94356928.56737041,
+      "swing": 27058046.207999945
+    },
+    {
+      "key": "electricityPrice",
+      "label": "Giá điện",
+      "low": 2985.6000000000004,
+      "high": 4478.4,
+      "lowDelta": -90155054.6963296,
+      "highDelta": -71500756.23041141,
+      "swing": 18654298.465918183
+    },
+    {
+      "key": "discountRate",
+      "label": "Lãi suất chiết khấu",
+      "low": 0,
+      "high": 0.12,
+      "lowDelta": -80827905.46337044,
+      "highDelta": -67417590.34464371,
+      "swing": 13410315.11872673
+    }
+  ],
+  "matrix27": [
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 0.8,
+      "kmPerYear": 10000,
+      "tcoIce": 507093103.63009024,
+      "tcoBev": 459552049.8584465,
+      "delta": -47541053.77164376,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 0.8,
+      "kmPerYear": 15000,
+      "tcoIce": 542804328.9708954,
+      "tcoBev": 476432693.2801696,
+      "delta": -66371635.6907258,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 0.8,
+      "kmPerYear": 25000,
+      "tcoIce": 614226779.6525056,
+      "tcoBev": 510193980.1236161,
+      "delta": -104032799.52888954,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 1,
+      "kmPerYear": 10000,
+      "tcoIce": 507093103.63009024,
+      "tcoBev": 465770149.34708583,
+      "delta": -41322954.2830044,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 1,
+      "kmPerYear": 15000,
+      "tcoIce": 542804328.9708954,
+      "tcoBev": 485759842.51312876,
+      "delta": -57044486.45776665,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 1,
+      "kmPerYear": 25000,
+      "tcoIce": 614226779.6525056,
+      "tcoBev": 525739228.8452146,
+      "delta": -88487550.80729103,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 1.2,
+      "kmPerYear": 10000,
+      "tcoIce": 507093103.63009024,
+      "tcoBev": 471988248.8357252,
+      "delta": -35104854.79436505,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 1.2,
+      "kmPerYear": 15000,
+      "tcoIce": 542804328.9708954,
+      "tcoBev": 495086991.7460878,
+      "delta": -47717337.22480762,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 0.8,
+      "electricityFactor": 1.2,
+      "kmPerYear": 25000,
+      "tcoIce": 614226779.6525056,
+      "tcoBev": 541284477.566813,
+      "delta": -72942302.08569264,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 0.8,
+      "kmPerYear": 10000,
+      "tcoIce": 522948716.30049276,
+      "tcoBev": 459552049.8584465,
+      "delta": -63396666.442046285,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 0.8,
+      "kmPerYear": 15000,
+      "tcoIce": 566587747.9764992,
+      "tcoBev": 476432693.2801696,
+      "delta": -90155054.6963296,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 0.8,
+      "kmPerYear": 25000,
+      "tcoIce": 653865811.328512,
+      "tcoBev": 510193980.1236161,
+      "delta": -143671831.20489585,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 1,
+      "kmPerYear": 10000,
+      "tcoIce": 522948716.30049276,
+      "tcoBev": 465770149.34708583,
+      "delta": -57178566.95340693,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 1,
+      "kmPerYear": 15000,
+      "tcoIce": 566587747.9764992,
+      "tcoBev": 485759842.51312876,
+      "delta": -80827905.46337044,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 1,
+      "kmPerYear": 25000,
+      "tcoIce": 653865811.328512,
+      "tcoBev": 525739228.8452146,
+      "delta": -128126582.48329735,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 1.2,
+      "kmPerYear": 10000,
+      "tcoIce": 522948716.30049276,
+      "tcoBev": 471988248.8357252,
+      "delta": -50960467.464767575,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 1.2,
+      "kmPerYear": 15000,
+      "tcoIce": 566587747.9764992,
+      "tcoBev": 495086991.7460878,
+      "delta": -71500756.23041141,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1,
+      "electricityFactor": 1.2,
+      "kmPerYear": 25000,
+      "tcoIce": 653865811.328512,
+      "tcoBev": 541284477.566813,
+      "delta": -112581333.76169896,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 0.8,
+      "kmPerYear": 10000,
+      "tcoIce": 538804328.9708954,
+      "tcoBev": 459552049.8584465,
+      "delta": -79252279.11244893,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 0.8,
+      "kmPerYear": 15000,
+      "tcoIce": 590371166.9821031,
+      "tcoBev": 476432693.2801696,
+      "delta": -113938473.7019335,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 0.8,
+      "kmPerYear": 25000,
+      "tcoIce": 693504843.0045184,
+      "tcoBev": 510193980.1236161,
+      "delta": -183310862.8809023,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 1,
+      "kmPerYear": 10000,
+      "tcoIce": 538804328.9708954,
+      "tcoBev": 465770149.34708583,
+      "delta": -73034179.62380958,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 1,
+      "kmPerYear": 15000,
+      "tcoIce": 590371166.9821031,
+      "tcoBev": 485759842.51312876,
+      "delta": -104611324.46897435,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 1,
+      "kmPerYear": 25000,
+      "tcoIce": 693504843.0045184,
+      "tcoBev": 525739228.8452146,
+      "delta": -167765614.15930378,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 1.2,
+      "kmPerYear": 10000,
+      "tcoIce": 538804328.9708954,
+      "tcoBev": 471988248.8357252,
+      "delta": -66816080.13517022,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 1.2,
+      "kmPerYear": 15000,
+      "tcoIce": 590371166.9821031,
+      "tcoBev": 495086991.7460878,
+      "delta": -95284175.23601532,
+      "winner": "BEV"
+    },
+    {
+      "fuelFactor": 1.2,
+      "electricityFactor": 1.2,
+      "kmPerYear": 25000,
+      "tcoIce": 693504843.0045184,
+      "tcoBev": 541284477.566813,
+      "delta": -152220365.4377054,
+      "winner": "BEV"
+    }
+  ],
+  "combined": [
+    {
+      "name": "Thuận lợi cho BEV",
+      "assumptions": {
+        "fuelPriceMultiplier": 1.2,
+        "electricityPriceMultiplier": 0.8,
+        "kmPerYear": 25000,
+        "bevRegistrationRate": 0,
+        "bevResaleRate": 0.55,
+        "ownershipYears": 5
+      },
+      "tcoNominal": -236210862.8809023,
+      "tcoNpv": -188683506.47595304,
+      "winner": "BEV",
+      "saving": 236210862.8809023,
+      "savingPercent": 34.06044893032756,
+      "tcoIce": 693504843.0045184,
+      "tcoBev": 457293980.1236161
+    },
+    {
+      "name": "Bất lợi cho BEV",
+      "assumptions": {
+        "fuelPriceMultiplier": 0.8,
+        "electricityPriceMultiplier": 1.2,
+        "kmPerYear": 10000,
+        "bevRegistrationRate": 0.12,
+        "bevResaleRate": 0.35,
+        "publicShare": 1,
+        "ownershipYears": 5
+      },
+      "tcoNominal": 82148034.54973483,
+      "tcoNpv": 65125957.10059214,
+      "winner": "ICE",
+      "saving": -82148034.54973483,
+      "savingPercent": -16.1997932848362,
+      "tcoIce": 507093103.63009024,
+      "tcoBev": 589241138.1798251
+    }
+  ],
+  "emissions": {
+    "ice": {
+      "scope": "TTW",
+      "annualEnergy": 1044,
+      "annualCo2Kg": 2411.64,
+      "co2GramsPerKm": 160.776,
+      "factorLabel": "Giả định mô phỏng"
+    },
+    "bev": {
+      "scope": "TTW",
+      "annualEnergy": 0,
+      "annualCo2Kg": 0,
+      "co2GramsPerKm": 0,
+      "gridKwh": 2283.9999999999995,
+      "gridCo2Kg": 1484.5999999999997,
+      "gridCo2GramsPerKm": 98.97333333333331,
+      "factorLabel": "Giả định mô phỏng – không phải hệ số chính thức của Việt Nam"
+    },
+    "ownershipPeriodYears": 5,
+    "ownershipPeriod": {
+      "iceTtwKg": 12058.199999999999,
+      "bevTtwKg": 0,
+      "bevGridIndirectKg": 7422.999999999998
+    },
+    "comparison": {
+      "ttwAvoidedKgPerYear": 2411.64,
+      "bevGridIndirectKgPerYear": 1484.5999999999997
+    },
+    "factors": {
+      "gasolineKgCo2PerLiter": 2.31,
+      "gridKgCo2PerKwh": 0.65,
+      "label": "Giả định mô phỏng"
+    }
+  },
+  "costComposition": {
+    "ice": {
+      "upfront": 567680000,
+      "energy": 118917095.0280192,
+      "maintenance": 45096743.68000001,
+      "tires": 12000000,
+      "insurance": 23093909.26848,
+      "fixed": 68750000,
+      "battery": 0,
+      "resale": -268950000
+    },
+    "bev": {
+      "upfront": 549000000,
+      "energy": 46635746.164795384,
+      "maintenance": 22548371.840000004,
+      "tires": 13333333.333333332,
+      "insurance": 23542391.175,
+      "fixed": 68750000,
+      "battery": 0,
+      "resale": -238050000
+    }
+  }
+}

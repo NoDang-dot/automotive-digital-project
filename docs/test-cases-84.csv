@@ -1,0 +1,85 @@
+﻿ID,Phân hệ,Mô tả,Đầu vào/điều kiện,Kết quả mong đợi,Kết quả thực tế,Trạng thái,Minh chứng,Phụ trách
+TV101,TV1,Đăng ký tài khoản hợp lệ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV102,TV1,Từ chối email trùng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV103,TV1,Từ chối email sai định dạng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV104,TV1,Từ chối mật khẩu dưới 8 ký tự,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV105,TV1,Đăng nhập đúng thông tin,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV106,TV1,Từ chối mật khẩu sai,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV107,TV1,JWT hết hạn trả 401,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV108,TV1,Đọc hồ sơ tài khoản,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV109,TV1,Cập nhật họ tên,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV110,TV1,Đổi mật khẩu đúng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV111,TV1,Từ chối đổi mật khẩu sai,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV112,TV1,Tạo xe xăng hợp lệ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV113,TV1,Tạo xe điện hợp lệ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV114,TV1,Từ chối loại xe không hợp lệ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV115,TV1,Từ chối biển số trùng trong tài khoản,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV116,TV1,Không xem xe tài khoản khác,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV117,TV1,Không sửa xe tài khoản khác,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV118,TV1,Không xóa xe còn hành trình,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV119,TV1,Kiểm tra tiêu hao âm,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV120,TV1,Kiểm tra dữ liệu xe sau tải lại,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV1
+TV201,TV2,Tạo hành trình hợp lệ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV202,TV2,Tạo hành trình 0 km,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV203,TV2,Từ chối km âm,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV204,TV2,Từ chối thời gian kết thúc trước bắt đầu,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV205,TV2,Tính km từ công-tơ-mét,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV206,TV2,Từ chối công-tơ-mét không khớp distance,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV207,TV2,Lọc hành trình theo xe,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV208,TV2,Lọc theo khoảng ngày,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV209,TV2,Thống kê km theo tháng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV210,TV2,Không sửa/xóa chuyến FINAL,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV2
+TV301,TV3,Thêm khoản chi hợp lệ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV302,TV3,Sửa khoản chi nháp,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV303,TV3,Xóa khoản chi nháp,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV304,TV3,Lọc theo loại chi,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV305,TV3,Tổng nhóm chi bằng tổng khoản,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV306,TV3,Chốt khi có khoản chi,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV307,TV3,Từ chối chốt khi không có khoản chi,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV308,TV3,Từ chối sửa khoản thuộc FINAL,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV309,TV3,Mở lại quyết toán FINAL,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV310,TV3,Tính chi phí/km khi km dương,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV311,TV3,Trả null chi phí/km khi km bằng 0,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV312,TV3,Từ chối số tiền âm,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV313,TV3,Từ chối số tiền thập phân,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV314,TV3,Từ chối loại năng lượng không phù hợp xe,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV315,TV3,Hai yêu cầu chốt đồng thời chỉ một yêu cầu thành công,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV3
+TV401,TV4,Validate bộ thông số cơ sở,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV402,TV4,Tính chi phí năng lượng/km ICE và BEV,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV403,TV4,Tính TCO từng năm,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV404,TV4,Tính TCO NPV,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV405,TV4,Tính TCO/km,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV406,TV4,Hoàn vốn tức thời,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV407,TV4,Hoàn vốn chính xác khi BEV chịu trước bạ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV408,TV4,Không hoàn vốn trong kỳ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV409,TV4,Xử lý không bao giờ hoàn vốn theo giả định,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV410,TV4,Ma trận độ nhạy 27 tổ hợp,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV411,TV4,Xếp hạng Swing,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV412,TV4,Độ nhạy giá xăng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV413,TV4,Độ nhạy giá điện,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV414,TV4,Độ nhạy quãng đường/năm,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV415,TV4,Độ nhạy tỷ lệ thanh lý,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV416,TV4,Độ nhạy chi phí bảo dưỡng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV417,TV4,Độ nhạy lãi suất chiết khấu trên NPV,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV418,TV4,CO2 TTW và điện lưới tách riêng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV419,TV4,Đối chiếu Python và JavaScript dưới 1 VNĐ,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Đã chạy unit test,PASS,backend/tests/tco-engine.test.mjs,TV4
+TV501,TV5,Dashboard tải dữ liệu thành công,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV502,TV5,Dashboard trạng thái rỗng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV503,TV5,Dashboard lỗi backend và thử lại,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV504,TV5,Bộ lọc phương tiện,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV505,TV5,Bộ lọc ngày,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV506,TV5,Bộ lọc nhóm ngày/tháng,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV507,TV5,KPI chỉ tính FINAL,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV508,TV5,Xuất Excel theo đúng bộ lọc,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV509,TV5,Xuất PDF tiếng Việt Unicode,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+TV510,TV5,Dashboard refresh sau thay đổi,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,TV5
+IT01,INTEGRATION,Đăng nhập và tạo hai loại xe,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT02,INTEGRATION,Tạo hai hành trình 120 km,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT03,INTEGRATION,Nhập chi phí ICE/BEV theo bộ demo,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT04,INTEGRATION,Chốt hai hành trình,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT05,INTEGRATION,Dashboard hiển thị 1.633 và 833 VNĐ/km,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT06,INTEGRATION,Thêm chuyến nháp không đổi tổng FINAL,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT07,INTEGRATION,Mở lại FINAL loại khỏi báo cáo chi phí,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT08,INTEGRATION,Tài khoản thứ hai không xem dữ liệu đầu,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT09,INTEGRATION,Không JWT trả 401,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION
+IT10,INTEGRATION,Hai phiên đồng thời chốt cùng chuyến,Theo SSOT v1.0 và fixture demo,Đúng quy tắc nghiệp vụ/API/công thức SSOT,Chưa chạy kiểm chứng thực tế,NOT RUN,Chưa có,INTEGRATION

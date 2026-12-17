@@ -1,0 +1,35 @@
+{
+  "name": "automotive-digital-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UTH Digital Automotive project — ICE vs BEV trip management, settlement and TCO analysis",
+  "type": "module",
+  "scripts": {
+    "test": "node --test backend/tests/*.test.mjs",
+    "generate": "node scripts/generate-experimental.mjs",
+    "generate:verified": "python scripts/generate-experimental.py",
+    "charts": "python scripts/generate-charts.py",
+    "verify": "npm test && npm run test:python && npm run generate:verified && npm run charts && npm run summary",
+    "start:api": "node backend/src/app.cjs",
+    "seed": "node backend/seeds/seed-demo.mjs",
+    "test:python": "python -m unittest discover -s tests -p \"test_*.py\" -v",
+    "test:integration": "node scripts/integration-smoke.mjs",
+    "summary": "python scripts/write-summary.py"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "chart.js": "^4.4.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.12.0",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "^18.3.1",
+    "vite": "^6.1.0",
+    "xlsx": "^0.18.5",
+    "jspdf": "^2.5.2"
+  },
+  "devDependencies": {}
+}
